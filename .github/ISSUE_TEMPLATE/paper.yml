@@ -1,8 +1,11 @@
 name: Paper
 description: A paper for the journal club (used by the weekly scan and for manual suggestions)
-title: "[Paper] "
+title: "YYYY-MM-DD "
 labels: ["paper"]
 body:
+  - type: markdown
+    attributes:
+      value: "Start the title with the publication date, e.g. `2026-11-23 V1 interlaminar coherence decreases with interocular conflict`, so the board sorts by date."
   - type: input
     id: authors
     attributes:

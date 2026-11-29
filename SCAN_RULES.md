@@ -80,7 +80,7 @@ Reviews and perspectives get the `review` label and are scored like any other pa
 ## 11. Issue contents
 
 Each paper issue has the `paper` label, which puts it in the board's "To evaluate" column. It contains:
-- title (also the issue title),
+- title. The issue title is `YYYY-MM-DD Title`, with no other prefix, so the board sorts by date. The date is the online publication date (epub; for preprints the posting date of the current version), else the print date, else the date the paper appeared in PubMed. Example: `2026-11-23 V1 interlaminar coherence decreases with interocular conflict`,
 - authors,
 - journal (or "bioRxiv"),
 - date,
