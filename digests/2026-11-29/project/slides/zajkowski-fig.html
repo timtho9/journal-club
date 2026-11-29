@@ -1,0 +1,29 @@
+<section id="zajkowski-fig" class="alt">
+<p class="eyebrow">Paper 2 · The idea in one picture</p>
+<h2 class="title">A constant input looks like gain after spiking</h2>
+<div class="in" style="--i:0; display:flex; align-items:center; gap:16px; margin-top:36px;">
+<div class="card" style="width:290px; padding:18px 22px;"><p class="small" style="color:#1B2433;"><b>Stimulus drive</b><br>disparity × time kernel</p></div>
+<p class="body" style="font-weight:700;">+</p>
+<div class="card" style="width:290px; padding:18px 22px;"><p class="small" style="color:#1B2433;"><b>Microsaccades</b><br>one shared kernel</p></div>
+<p class="body" style="font-weight:700;">+</p>
+<div class="card warm" style="width:290px; padding:18px 22px;"><p class="small" style="color:#1B2433;"><b>Attention, choice</b><br>constant offset</p></div>
+<x-shape kind="arrow-right" style="width:72px; height:36px; background:#1B2433;"></x-shape>
+<div style="background:#1B2433; padding:18px 22px; width:250px;"><p class="small" style="color:#F6F4EF;"><b>Fixed spiking nonlinearity</b></p></div>
+<x-shape kind="arrow-right" style="width:72px; height:36px; background:#1B2433;"></x-shape>
+<p class="small" style="color:#1B2433; width:140px;"><b>Firing rate</b></p>
+</div>
+<div class="in" style="--i:1; display:grid; grid-template-columns:1fr 1fr; gap:64px; margin-top:40px;">
+<div>
+<p class="body"><b>Input:</b> attention shifts the curve up</p>
+<svg aria-label="Two identical bell-shaped tuning curves; the attended one is shifted upward by a constant" width="560" height="360" viewBox="0 0 560 360" style="margin-top:12px;"><rect x="0" y="0" width="560" height="360" fill="#FBFAF7"/><path d="M20 340 L540 340" stroke="#4D5868" stroke-width="2"/><path d="M20 20 L20 340" stroke="#4D5868" stroke-width="2"/><path d="M20 287 L33 286 L46 286 L59 286 L72 285 L85 284 L98 283 L111 280 L124 276 L137 270 L150 262 L163 252 L176 238 L189 223 L202 205 L215 187 L228 168 L241 152 L254 138 L267 130 L280 127 L293 130 L306 138 L319 152 L332 168 L345 187 L358 205 L371 223 L384 238 L397 252 L410 262 L423 270 L436 276 L449 280 L462 283 L475 284 L488 285 L501 286 L514 286 L527 286 L540 287" fill="none" stroke="#8A93A0" stroke-width="6"/><path d="M20 220 L33 220 L46 220 L59 219 L72 219 L85 218 L98 216 L111 213 L124 209 L137 203 L150 195 L163 185 L176 172 L189 156 L202 139 L215 120 L228 101 L241 85 L254 72 L267 63 L280 60 L293 63 L306 72 L319 85 L332 101 L345 120 L358 139 L371 156 L384 172 L397 185 L410 195 L423 203 L436 209 L449 213 L462 216 L475 218 L488 219 L501 219 L514 220 L527 220 L540 220" fill="none" stroke="#B4561F" stroke-width="6"/><path d="M470 287 L470 228" stroke="#1B2433" stroke-width="3"/><path d="M462 236 L470 222 L478 236 Z" fill="#1B2433"/></svg>
+<p class="small">x: stimulus disparity · y: summed input</p>
+</div>
+<div>
+<p class="body"><b>Output:</b> the same shift looks like a gain</p>
+<svg aria-label="After an exponential nonlinearity, the attended tuning curve has a taller peak than the unattended one" width="560" height="360" viewBox="0 0 560 360" style="margin-top:12px;"><rect x="0" y="0" width="560" height="360" fill="#FBFAF7"/><path d="M20 340 L540 340" stroke="#4D5868" stroke-width="2"/><path d="M20 20 L20 340" stroke="#4D5868" stroke-width="2"/><path d="M20 284 L33 284 L46 284 L59 284 L72 284 L85 283 L98 283 L111 281 L124 280 L137 277 L150 273 L163 268 L176 260 L189 250 L202 237 L215 222 L228 205 L241 187 L254 171 L267 159 L280 155 L293 159 L306 171 L319 187 L332 205 L345 222 L358 237 L371 250 L384 260 L397 268 L410 273 L423 277 L436 280 L449 281 L462 283 L475 283 L488 284 L501 284 L514 284 L527 284 L540 284" fill="none" stroke="#8A93A0" stroke-width="6"/><path d="M20 248 L33 248 L46 248 L59 248 L72 247 L85 247 L98 245 L111 243 L124 240 L137 236 L150 230 L163 221 L176 208 L189 192 L202 171 L215 145 L228 117 L241 87 L254 61 L267 42 L280 35 L293 42 L306 61 L319 87 L332 117 L345 145 L358 171 L371 192 L384 208 L397 221 L410 230 L423 236 L436 240 L449 243 L462 245 L475 247 L488 247 L501 248 L514 248 L527 248 L540 248" fill="none" stroke="#B4561F" stroke-width="6"/></svg>
+<p class="small">x: stimulus disparity · y: firing rate (exponential output)</p>
+</div>
+</div>
+<div class="foot"><p><span style="color:#B4561F;"><b>Orange: attended</b></span> · <b>Grey: unattended</b> · Illustration of the model idea, not data</p><p>6</p></div>
+<aside>This is a toy illustration I drew to explain the model logic: a Gaussian tuning curve plus a constant offset, passed through an exponential. In the input panel both curves have the same height above their baseline; in the output panel the attended curve's peak modulation is about 1.6 times larger. That is the paper's argument: multiplicative-looking attention effects in firing rates can come from an additive input and a fixed spiking nonlinearity. For the real data, see their Figs 2 and 3 (bioRxiv, CC0).</aside>
+</section>
