@@ -15,6 +15,8 @@ $fields = (gh project field-list $N --owner $Owner --format json | ConvertFrom-J
 $status = $fields | Where-Object { $_.name -eq 'Status' }
 $presenter = $fields | Where-Object { $_.name -eq 'Presenter' }
 $opt = @{}; foreach ($o in $status.options) { $opt[$o.name] = $o.id }
+# The board calls this column "Present"; accept either name.
+if (-not $opt.ContainsKey('Presented') -and $opt.ContainsKey('Present')) { $opt['Presented'] = $opt['Present'] }
 foreach ($need in 'To present','Presented','Rejected') {
   if (-not $opt.ContainsKey($need)) { throw "Status has no option '$need'. Options are: $($status.options.name -join ', ')" }
 }
