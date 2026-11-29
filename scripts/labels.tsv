@@ -1,0 +1,21 @@
+paper	0366d6	A paper suggested for the journal club
+score: 9-10	b60205	Must read: core to our lab's questions
+score: 7-8	d93f0b	Strongly relevant
+score: 5-6	fbca04	Possibly relevant, worth a look
+score: 1-4	c5def5	Peripheral, kept for completeness
+topic: gamma synchronization	5319e7	Gamma-band synchronization, communication through coherence, routing
+topic: selective attention	1d76db	Selective visual attention in macaque visual cortex
+topic: causal manipulation	0e8a16	Microstimulation, closed-loop or phase-dependent stimulation, causal role of oscillations
+topic: cell assemblies	006b75	Flexible information exchange, functional connectivity, phase coding
+topic: decision making	0052cc	Perceptual decision-making and change detection
+topic: working memory	7057ff	Working memory and attention interactions
+topic: rhythmic attention	c2e0c6	Rhythmic sampling of attention
+topic: population coding	bfd4f2	Population coding and decoding of attentional state
+topic: theta	d4c5f9	Theta oscillations, theta-gamma coupling
+topic: microsaccades	f9d0c4	Microsaccades and fixational eye movements
+topic: refractive errors	fef2c0	Refractive errors in macaques
+methods	bfdadc	Mainly a methods or techniques paper
+own lab	000000	Paper by AG Kreiter or close collaborators
+cites our work	e99695	Cites a lab paper we track
+review	ededed	Review or perspective article
+preprint	cccccc	Not yet peer reviewed (bioRxiv etc.)

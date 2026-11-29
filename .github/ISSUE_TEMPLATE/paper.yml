@@ -1,0 +1,55 @@
+name: Paper
+description: A paper for the journal club (used by the weekly scan and for manual suggestions)
+title: "[Paper] "
+labels: ["paper"]
+body:
+  - type: input
+    id: authors
+    attributes:
+      label: Authors
+      placeholder: "Drebitz E, Rausch LP, Kreiter AK"
+    validations:
+      required: true
+  - type: input
+    id: journal
+    attributes:
+      label: Journal and year
+      placeholder: "Nature Communications, 2025"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link (DOI preferred)
+      placeholder: "https://doi.org/10.1038/..."
+    validations:
+      required: true
+  - type: textarea
+    id: abstract
+    attributes:
+      label: Abstract
+    validations:
+      required: true
+  - type: input
+    id: keywords
+    attributes:
+      label: Keywords
+      placeholder: "gamma synchronization, V4, attention, microstimulation"
+  - type: dropdown
+    id: score
+    attributes:
+      label: Relevance score (1-10)
+      description: How relevant is this for AG Kreiter? Also add the matching "score:" label.
+      options: ["10", "9", "8", "7", "6", "5", "4", "3", "2", "1"]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters for us
+      description: One or two sentences linking the paper to our topics (see topics.md).
+  - type: input
+    id: suggested_by
+    attributes:
+      label: Suggested by
+      placeholder: "Weekly scan, or your name"
