@@ -1,0 +1,19 @@
+<section id="zajkowski">
+<p class="eyebrow">Paper 2 · Score 9</p>
+<h2 class="title">In V2/V3, attention acts as an additive input</h2>
+<p class="meta">Zajkowski, Quinn, Seillier, Bellet, Butts &amp; Nienborg · bioRxiv 2026 (v2) · 2 macaques, 1,178 units, disparity task</p>
+<div class="question" style="margin-top:28px;"><p>Do attention, microsaccades and choice interact with stimulus tuning, or do they simply add up?</p></div>
+<div class="cols" style="margin-top:28px;">
+<ul class="points">
+<li><b>One additive model wins:</b> stimulus kernel + microsaccade kernel + constant attention offset, through a fixed spiking nonlinearity.</li>
+<li><b>Tuning is preserved:</b> attended vs unattended disparity kernels match (median R² 0.86 in V2, 0.88 in V3).</li>
+</ul>
+<ul class="points">
+<li><b>Microsaccades don’t explain attention:</b> the effect is the same for microsaccades toward and away from the attended side.</li>
+<li><b>Choice signals behave the same way</b>, an additive, stimulus-independent shift.</li>
+</ul>
+</div>
+<div class="why"><p><b>Why it matters for us:</b> a clean answer to the microsaccade-vs-attention debate, and a reminder that gain-like effects in rates need not mean multiplicative mechanisms. Worth asking how synchrony would fit into such a model.</p></div>
+<div class="foot"><p>doi.org/10.64898/2026.11.01.763479 · issue #4</p><p>5</p></div>
+<aside>Task design is the key: two random-dot stereograms, one per hemifield, block-cued; the monkey reports near/far with an up/down saccade to targets whose vertical position is randomised. So attention (left/right), motor plan (up/down) and microsaccade direction are decoupled. Model comparison is 5-fold cross-validated. Allowing attention-dependent tuning gave a median +0.3 % log-likelihood, no systematic improvement; allowing attention × direction-dependent microsaccade kernels made fits worse (mean −1.7 %), i.e. overfitting. The authors suggest neuromodulators as a possible substrate for the baseline shifts. They only model rates, so oscillatory coordination is outside their scope.</aside>
+</section>
