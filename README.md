@@ -46,7 +46,7 @@ Edit [`topics.md`](topics.md): add a topic, lab or source as a bullet in the rig
 
 ## Setting up the board from scratch
 
-You need the [GitHub CLI](https://cli.github.com) logged in with the `project` scope:
+You need the [GitHub CLI](https://cli.github.com) (and `jq`) logged in with the `project` scope:
 
 ```bash
 gh auth login
