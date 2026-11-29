@@ -104,6 +104,6 @@ The scan is a scheduled Claude task. To move it to someone else (a new maintaine
 ## Status
 
 - [x] Repository, labels, issue template, README
-- [ ] Project board created (`scripts/setup-board.sh timtho9 journal-club`) and web UI steps done
+- [x] Project board created (by hand in the web UI, 2026-11-29)
 - [ ] Weekly scan scheduled
 - [ ] Moved to lab organization
